@@ -5,8 +5,8 @@ This is everything I've done over the past 4  months, and I'm posting it here to
 		-  Game:
  			+ caro.c
  		- Leet_Code:
-		 	+ plus_one.c
-		 	+ spiral_matrix.c
+		 	+ 0066-PlusOne.c
+		 	+ 0054-SpiralMatrix.c
 	 	- Other:
 		 	+ gp_sum.c
 		 	+ rainbow_font.c
@@ -29,3 +29,6 @@ This is everything I've done over the past 4  months, and I'm posting it here to
 	- C:
 		- Sort/Array:
 			+ merge_sort.c
+	- Python:
+		- Leet_Code:
+			+ 0003-LongestSubstring.py
