@@ -1,5 +1,5 @@
 # Coding_Journey_v1
-This is everything I've done over the past 4  months, and I'm posting it here to keep it as a significant milestone for my future (studying at MIT and Stanford).
+This is everything I've done over the past 6  months, and I'm posting it here to keep it as a significant milestone for my future (studying at MIT and Stanford).
 - Month 1-2: 
 	- C:
 		-  Game:
@@ -32,3 +32,6 @@ This is everything I've done over the past 4  months, and I'm posting it here to
 	- Python:
 		- Leet_Code:
 			+ 0003-LongestSubstring.py
+			+ 0038-Count&Say.py
+	- Note: During these two months, I haven't been able to write code regularly because I've been reviewing my math skills.)
+- Month 7-8:
